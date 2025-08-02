@@ -1,0 +1,775 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MRJ Tecnologia - Soluções em Eletrônica Industrial</title>
+  
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+  
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- Custom Styles -->
+  <link rel="stylesheet" href="styles.css">
+  
+  <!-- Custom Tailwind Configuration -->
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            'sans': ['Inter', 'system-ui', 'sans-serif'],
+          },
+          colors: {
+            'blue': {
+              50: '#eff6ff',
+              100: '#dbeafe',
+              200: '#bfdbfe',
+              300: '#93c5fd',
+              400: '#60a5fa',
+              500: '#3b82f6',
+              600: '#2563eb',
+              700: '#1d4ed8',
+              800: '#1e40af',
+              900: '#1e3a8a',
+            }
+          }
+        }
+      }
+    }
+  </script>
+
+
+</head>
+<body class="bg-gray-50 text-gray-900 overflow-x-hidden">
+
+  <!-- Header -->
+  <header class="bg-gradient-to-r from-blue-900 to-blue-800 text-white shadow-xl relative z-50">
+    <div class="container mx-auto px-6 py-3">
+      <div class="flex items-center justify-between flex-wrap">
+        <div class="flex items-center space-x-3 sm:space-x-4">
+          <img src="logo.png" alt="Logo MRJ Tecnologia" class="logo-img h-10 w-auto max-w-[100px] sm:max-w-[120px] rounded-lg shadow-md object-contain" />
+          <div class="flex flex-col">
+            <h1 class="text-xl sm:text-2xl font-bold leading-tight">MRJ Tecnologia</h1>
+            <span class="text-blue-200 text-xs sm:text-sm font-medium">Eletrônica Industrial</span>
+          </div>
+        </div>
+        
+        <!-- Mobile menu button -->
+        <button id="mobile-menu-btn" class="md:hidden focus:outline-none p-2 rounded-lg hover:bg-blue-800 transition-colors duration-300">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+          </svg>
+        </button>
+        
+        <!-- Desktop Navigation -->
+        <nav class="hidden md:flex items-center space-x-1">
+          <a href="#sobre" class="px-4 py-2 rounded-lg hover:bg-blue-800 hover:text-blue-100 transition-all duration-300 font-medium">Sobre</a>
+          <a href="#servicos" class="px-4 py-2 rounded-lg hover:bg-blue-800 hover:text-blue-100 transition-all duration-300 font-medium">Serviços</a>
+          <a href="#portfolio" class="px-4 py-2 rounded-lg hover:bg-blue-800 hover:text-blue-100 transition-all duration-300 font-medium">Projetos</a>
+          <a href="#diferenciais" class="px-4 py-2 rounded-lg hover:bg-blue-800 hover:text-blue-100 transition-all duration-300 font-medium">Diferenciais</a>
+          <a href="#contato" class="px-4 py-2 bg-blue-600 hover:bg-blue-700 rounded-lg transition-all duration-300 font-medium shadow-lg">Contato</a>
+        </nav>
+      </div>
+      
+      <!-- Mobile Navigation -->
+      <nav id="mobile-menu" class="hidden md:hidden mt-4 pb-4 border-t border-blue-800 pt-4">
+        <div class="flex flex-col space-y-2">
+          <a href="#sobre" class="px-4 py-3 rounded-lg hover:bg-blue-800 hover:text-blue-100 transition-all duration-300 font-medium">Sobre</a>
+          <a href="#servicos" class="px-4 py-3 rounded-lg hover:bg-blue-800 hover:text-blue-100 transition-all duration-300 font-medium">Serviços</a>
+          <a href="#portfolio" class="px-4 py-3 rounded-lg hover:bg-blue-800 hover:text-blue-100 transition-all duration-300 font-medium">Projetos</a>
+          <a href="#diferenciais" class="px-4 py-3 rounded-lg hover:bg-blue-800 hover:text-blue-100 transition-all duration-300 font-medium">Diferenciais</a>
+          <a href="#contato" class="px-4 py-3 bg-blue-600 hover:bg-blue-700 rounded-lg transition-all duration-300 font-medium text-center shadow-lg">Contato</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="bg-gradient-to-r from-blue-50 to-blue-100 py-12 sm:py-16 lg:py-20">
+    <div class="container mx-auto px-4 sm:px-6 text-center">
+      <div class="animate-fadeInUp max-w-5xl mx-auto">
+        <h1 class="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold text-blue-900 mb-4 sm:mb-6 leading-tight">
+          Soluções em eletrônica industrial
+        </h1>
+        <p class="text-lg sm:text-xl md:text-2xl text-gray-700 mb-6 sm:mb-8 max-w-4xl mx-auto leading-relaxed">
+          Especialistas em sistemas embarcados, automação e soluções personalizadas para sua empresa.
+        </p>
+        
+        <div class="flex flex-col sm:flex-row gap-3 sm:gap-4 justify-center items-center max-w-md sm:max-w-none mx-auto">
+          <a href="#contato" class="w-full sm:w-auto bg-blue-600 hover:bg-blue-700 text-white px-6 sm:px-8 py-3 sm:py-4 rounded-lg font-semibold transition-all duration-300 transform hover:scale-105 shadow-lg text-center">
+            Entre em Contato
+          </a>
+          <a href="#portfolio" class="w-full sm:w-auto border-2 border-blue-600 text-blue-600 hover:bg-blue-600 hover:text-white px-6 sm:px-8 py-3 sm:py-4 rounded-lg font-semibold transition-all duration-300 text-center">
+            Ver Projetos
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="sobre" class="py-16 bg-white">
+    <div class="container mx-auto px-6">
+      <div class="max-w-4xl mx-auto">
+        <div class="animate-fadeInUp">
+          <h2 class="text-4xl font-bold text-blue-900 mb-8 text-center">
+            Sobre a MRJ Tecnologia
+          </h2>
+          
+          <div class="bg-gradient-to-r from-blue-50 to-blue-100 rounded-2xl p-8 shadow-lg">
+            <p class="text-lg text-gray-700 leading-relaxed text-center">
+              A MRJ Tecnologia oferece soluções tecnológicas sob medida em manutenção de equipamentos industriais como painéis de controle de grupo de geradores, inversores de frequência para energia fotovoltaica, soft-starters, atuadores eletrônicos e muito mais.
+            </p>
+          </div>
+          
+          <div class="grid md:grid-cols-3 gap-8 mt-12">
+            <div class="text-center p-6 rounded-lg bg-blue-50 hover:bg-blue-100 transition-colors duration-300">
+              <div class="w-16 h-16 bg-blue-600 rounded-full flex items-center justify-center mx-auto mb-4">
+                <i class="fas fa-cogs text-white text-2xl"></i>
+              </div>
+              <h3 class="text-xl font-semibold text-blue-900 mb-2">Experiência</h3>
+              <p class="text-gray-600">Anos de experiência em eletrônica industrial</p>
+            </div>
+            
+            <div class="text-center p-6 rounded-lg bg-blue-50 hover:bg-blue-100 transition-colors duration-300">
+              <div class="w-16 h-16 bg-blue-600 rounded-full flex items-center justify-center mx-auto mb-4">
+                <i class="fas fa-lightbulb text-white text-2xl"></i>
+              </div>
+              <h3 class="text-xl font-semibold text-blue-900 mb-2">Inovação</h3>
+              <p class="text-gray-600">Soluções personalizadas e inovadoras</p>
+            </div>
+            
+            <div class="text-center p-6 rounded-lg bg-blue-50 hover:bg-blue-100 transition-colors duration-300">
+              <div class="w-16 h-16 bg-blue-600 rounded-full flex items-center justify-center mx-auto mb-4">
+                <i class="fas fa-handshake text-white text-2xl"></i>
+              </div>
+              <h3 class="text-xl font-semibold text-blue-900 mb-2">Confiança</h3>
+              <p class="text-gray-600">Parcerias sólidas e duradouras</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services Section -->
+  <section id="servicos" class="py-16 bg-gray-50">
+    <div class="container mx-auto px-6">
+      <div class="animate-fadeInUp">
+        <h2 class="text-4xl font-bold text-blue-900 mb-4 text-center">
+          Serviços
+        </h2>
+        <p class="text-xl text-gray-600 text-center mb-12 max-w-3xl mx-auto">
+          Oferecemos soluções completas em eletrônica industrial com foco em qualidade e inovação
+        </p>
+      </div>
+      
+      <div class="grid md:grid-cols-3 gap-8 max-w-6xl mx-auto">
+        <div class="animate-fadeInUp">
+          <div class="bg-white rounded-2xl p-8 shadow-lg hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2 h-full">
+            <div class="w-16 h-16 bg-gradient-to-r from-blue-600 to-blue-700 rounded-full flex items-center justify-center mb-6 mx-auto">
+              <i class="fas fa-robot text-white text-2xl"></i>
+            </div>
+            
+            <h3 class="text-2xl font-bold text-blue-900 mb-4 text-center">
+              Automação
+            </h3>
+            
+            <p class="text-gray-600 text-center leading-relaxed">
+              Desenvolvimento de sistemas para controle e monitoramento industrial.
+            </p>
+            
+            <div class="mt-6 pt-6 border-t border-gray-100">
+              <ul class="text-sm text-gray-500 space-y-2">
+                <li class="flex items-center">
+                  <i class="fas fa-check text-blue-600 mr-2"></i>
+                  Sistemas de controle
+                </li>
+                <li class="flex items-center">
+                  <i class="fas fa-check text-blue-600 mr-2"></i>
+                  Monitoramento remoto
+                </li>
+                <li class="flex items-center">
+                  <i class="fas fa-check text-blue-600 mr-2"></i>
+                  Integração de processos
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        
+        <div class="animate-fadeInUp">
+          <div class="bg-white rounded-2xl p-8 shadow-lg hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2 h-full">
+            <div class="w-16 h-16 bg-gradient-to-r from-blue-600 to-blue-700 rounded-full flex items-center justify-center mb-6 mx-auto">
+              <i class="fas fa-microchip text-white text-2xl"></i>
+            </div>
+            
+            <h3 class="text-2xl font-bold text-blue-900 mb-4 text-center">
+              Projetos Embarcados
+            </h3>
+            
+            <p class="text-gray-600 text-center leading-relaxed">
+              Criação de soluções com microcontroladores, incluindo PIC, Arduino, ESP32 e mais.
+            </p>
+            
+            <div class="mt-6 pt-6 border-t border-gray-100">
+              <ul class="text-sm text-gray-500 space-y-2">
+                <li class="flex items-center">
+                  <i class="fas fa-check text-blue-600 mr-2"></i>
+                  Microcontroladores PIC
+                </li>
+                <li class="flex items-center">
+                  <i class="fas fa-check text-blue-600 mr-2"></i>
+                  Arduino e ESP32
+                </li>
+                <li class="flex items-center">
+                  <i class="fas fa-check text-blue-600 mr-2"></i>
+                  Sistemas IoT
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        
+        <div class="animate-fadeInUp">
+          <div class="bg-white rounded-2xl p-8 shadow-lg hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2 h-full">
+            <div class="w-16 h-16 bg-gradient-to-r from-blue-600 to-blue-700 rounded-full flex items-center justify-center mb-6 mx-auto">
+              <i class="fas fa-users text-white text-2xl"></i>
+            </div>
+            
+            <h3 class="text-2xl font-bold text-blue-900 mb-4 text-center">
+              Consultoria Técnica
+            </h3>
+            
+            <p class="text-gray-600 text-center leading-relaxed">
+              Suporte especializado em eletrônica e integração de hardware e software.
+            </p>
+            
+            <div class="mt-6 pt-6 border-t border-gray-100">
+              <ul class="text-sm text-gray-500 space-y-2">
+                <li class="flex items-center">
+                  <i class="fas fa-check text-blue-600 mr-2"></i>
+                  Análise técnica
+                </li>
+                <li class="flex items-center">
+                  <i class="fas fa-check text-blue-600 mr-2"></i>
+                  Integração de sistemas
+                </li>
+                <li class="flex items-center">
+                  <i class="fas fa-check text-blue-600 mr-2"></i>
+                  Suporte especializado
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contato" class="py-16 bg-white">
+    <div class="container mx-auto px-6">
+      <div class="animate-fadeInUp">
+        <h2 class="text-4xl font-bold text-blue-900 mb-4 text-center">
+          Contato
+        </h2>
+        <p class="text-xl text-gray-600 text-center mb-12 max-w-3xl mx-auto">
+          Entre em contato conosco e descubra como podemos ajudar sua empresa
+        </p>
+      </div>
+      
+      <div class="grid lg:grid-cols-2 gap-6 lg:gap-12 max-w-6xl mx-auto">
+        <!-- Contact Info -->
+        <div class="animate-fadeInLeft">
+          <div class="bg-gradient-to-r from-blue-50 to-blue-100 rounded-2xl p-8 h-full">
+            <h3 class="text-2xl font-bold text-blue-900 mb-8">
+              Fale com a MRJ Tecnologia
+            </h3>
+            
+            <div class="space-y-6">
+              <div class="flex items-center space-x-4 p-4 bg-white rounded-lg shadow-sm hover:shadow-md transition-shadow duration-300">
+                <div class="w-12 h-12 bg-blue-600 rounded-full flex items-center justify-center flex-shrink-0">
+                  <i class="fas fa-envelope text-white"></i>
+                </div>
+                <div class="min-w-0 flex-1">
+                  <p class="font-semibold text-blue-900">E-mail</p>
+                  <a href="mailto:contato.mrjtecnologia@gmail.com" class="text-gray-600 hover:text-blue-600 transition-colors duration-300 break-all block">
+                    contato.mrjtecnologia@gmail.com
+                  </a>
+                </div>
+              </div>
+              
+              <div class="flex items-center space-x-4 p-4 bg-white rounded-lg shadow-sm hover:shadow-md transition-shadow duration-300">
+                <div class="w-12 h-12 bg-blue-600 rounded-full flex items-center justify-center flex-shrink-0">
+                  <i class="fas fa-map-marker-alt text-white"></i>
+                </div>
+                <div class="min-w-0 flex-1">
+                  <p class="font-semibold text-blue-900">Endereço</p>
+                  <p class="text-gray-600">Travessa Tijucas, 109E - Chapecó, SC</p>
+                </div>
+              </div>
+              
+              <div class="flex items-center space-x-4 p-4 bg-white rounded-lg shadow-sm hover:shadow-md transition-shadow duration-300">
+                <div class="w-12 h-12 bg-green-500 rounded-full flex items-center justify-center flex-shrink-0">
+                  <i class="fab fa-whatsapp text-white"></i>
+                </div>
+                <div class="min-w-0 flex-1">
+                  <p class="font-semibold text-blue-900">WhatsApp</p>
+                  <a href="https://wa.me/5549999052518" target="_blank" class="text-gray-600 hover:text-green-500 transition-colors duration-300">
+                    (49) 99905-2518
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Additional Contact Info -->
+        <div class="animate-fadeInRight">
+          <div class="bg-white rounded-2xl p-8 shadow-lg border border-gray-100 h-full">
+            <h3 class="text-2xl font-bold text-blue-900 mb-6">
+              Horário de Atendimento
+            </h3>
+            
+            <div class="space-y-4">
+              <div class="flex items-center space-x-3">
+                <i class="fas fa-clock text-blue-600 text-xl"></i>
+                <div>
+                  <p class="font-semibold text-gray-700">Segunda a Sexta</p>
+                  <p class="text-gray-600">08:00 às 18:00</p>
+                </div>
+              </div>
+              
+              <div class="flex items-center space-x-3">
+                <i class="fas fa-clock text-blue-600 text-xl"></i>
+                <div>
+                  <p class="font-semibold text-gray-700">Sábado</p>
+                  <p class="text-gray-600">08:00 às 12:00</p>
+                </div>
+              </div>
+              
+              <div class="flex items-center space-x-3">
+                <i class="fas fa-tools text-blue-600 text-xl"></i>
+                <div>
+                  <p class="font-semibold text-gray-700">Atendimento Emergencial</p>
+                  <p class="text-gray-600">24h via WhatsApp</p>
+                </div>
+              </div>
+            </div>
+            
+            <div class="mt-8 p-4 bg-blue-50 rounded-lg">
+              <p class="text-center text-blue-900 font-semibold mb-2">
+                Pronto para ajudar seu negócio!
+              </p>
+              <p class="text-center text-gray-600 text-sm">
+                Entre em contato conosco através dos canais disponíveis
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Portfolio Section -->
+  <section id="portfolio" class="py-16 bg-gray-50">
+    <div class="container mx-auto px-6">
+      <div class="animate-fadeInUp">
+        <h2 class="text-4xl font-bold text-blue-900 mb-4 text-center">
+          Projetos Realizados
+        </h2>
+        <p class="text-xl text-gray-600 text-center mb-12 max-w-3xl mx-auto">
+          Conheça alguns dos projetos que desenvolvemos e as soluções que implementamos
+        </p>
+      </div>
+      
+      <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8 max-w-6xl mx-auto">
+        <div class="animate-fadeInUp">
+          <div class="bg-white rounded-2xl p-6 shadow-lg hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2">
+            <div class="w-16 h-16 bg-gradient-to-r from-blue-600 to-blue-700 rounded-full flex items-center justify-center mb-4 mx-auto">
+              <i class="fas fa-solar-panel text-white text-2xl"></i>
+            </div>
+            
+            <h3 class="text-xl font-bold text-blue-900 mb-3 text-center">
+              Sistema Fotovoltaico Industrial
+            </h3>
+            
+            <p class="text-gray-600 text-center text-sm leading-relaxed mb-4">
+              Desenvolvimento de inversores de frequência para sistema de energia solar em indústria de grande porte.
+            </p>
+            
+            <div class="flex flex-wrap gap-2 justify-center">
+              <span class="bg-blue-100 text-blue-800 text-xs px-2 py-1 rounded-full">Inversores</span>
+              <span class="bg-blue-100 text-blue-800 text-xs px-2 py-1 rounded-full">Automação</span>
+              <span class="bg-blue-100 text-blue-800 text-xs px-2 py-1 rounded-full">Solar</span>
+            </div>
+          </div>
+        </div>
+        
+        <div class="animate-fadeInUp">
+          <div class="bg-white rounded-2xl p-6 shadow-lg hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2">
+            <div class="w-16 h-16 bg-gradient-to-r from-blue-600 to-blue-700 rounded-full flex items-center justify-center mb-4 mx-auto">
+              <i class="fas fa-cogs text-white text-2xl"></i>
+            </div>
+            
+            <h3 class="text-xl font-bold text-blue-900 mb-3 text-center">
+              Painel de Controle para Geradores
+            </h3>
+            
+            <p class="text-gray-600 text-center text-sm leading-relaxed mb-4">
+              Sistema de controle inteligente para grupo de geradores com monitoramento remoto e failover automático.
+            </p>
+            
+            <div class="flex flex-wrap gap-2 justify-center">
+              <span class="bg-blue-100 text-blue-800 text-xs px-2 py-1 rounded-full">Controle</span>
+              <span class="bg-blue-100 text-blue-800 text-xs px-2 py-1 rounded-full">Geradores</span>
+              <span class="bg-blue-100 text-blue-800 text-xs px-2 py-1 rounded-full">IoT</span>
+            </div>
+          </div>
+        </div>
+        
+        <div class="animate-fadeInUp">
+          <div class="bg-white rounded-2xl p-6 shadow-lg hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2">
+            <div class="w-16 h-16 bg-gradient-to-r from-blue-600 to-blue-700 rounded-full flex items-center justify-center mb-4 mx-auto">
+              <i class="fas fa-microchip text-white text-2xl"></i>
+            </div>
+            
+            <h3 class="text-xl font-bold text-blue-900 mb-3 text-center">
+              Sistema Embarcado para Automação
+            </h3>
+            
+            <p class="text-gray-600 text-center text-sm leading-relaxed mb-4">
+              Desenvolvimento de sistema embarcado com ESP32 para automação de processos industriais.
+            </p>
+            
+            <div class="flex flex-wrap gap-2 justify-center">
+              <span class="bg-blue-100 text-blue-800 text-xs px-2 py-1 rounded-full">ESP32</span>
+              <span class="bg-blue-100 text-blue-800 text-xs px-2 py-1 rounded-full">Embarcado</span>
+              <span class="bg-blue-100 text-blue-800 text-xs px-2 py-1 rounded-full">Industrial</span>
+            </div>
+          </div>
+        </div>
+        
+        <div class="animate-fadeInUp">
+          <div class="bg-white rounded-2xl p-6 shadow-lg hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2">
+            <div class="w-16 h-16 bg-gradient-to-r from-blue-600 to-blue-700 rounded-full flex items-center justify-center mb-4 mx-auto">
+              <i class="fas fa-bolt text-white text-2xl"></i>
+            </div>
+            
+            <h3 class="text-xl font-bold text-blue-900 mb-3 text-center">
+              Soft-Starter Personalizado
+            </h3>
+            
+            <p class="text-gray-600 text-center text-sm leading-relaxed mb-4">
+              Desenvolvimento de soft-starter customizado para motores de alta potência em aplicação específica.
+            </p>
+            
+            <div class="flex flex-wrap gap-2 justify-center">
+              <span class="bg-blue-100 text-blue-800 text-xs px-2 py-1 rounded-full">Soft-Start</span>
+              <span class="bg-blue-100 text-blue-800 text-xs px-2 py-1 rounded-full">Motores</span>
+              <span class="bg-blue-100 text-blue-800 text-xs px-2 py-1 rounded-full">Custom</span>
+            </div>
+          </div>
+        </div>
+        
+        <div class="animate-fadeInUp">
+          <div class="bg-white rounded-2xl p-6 shadow-lg hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2">
+            <div class="w-16 h-16 bg-gradient-to-r from-blue-600 to-blue-700 rounded-full flex items-center justify-center mb-4 mx-auto">
+              <i class="fas fa-laptop-code text-white text-2xl"></i>
+            </div>
+            
+            <h3 class="text-xl font-bold text-blue-900 mb-3 text-center">
+              Sistema de Monitoramento
+            </h3>
+            
+            <p class="text-gray-600 text-center text-sm leading-relaxed mb-4">
+              Desenvolvimento de sistema de monitoramento em tempo real para equipamentos industriais.
+            </p>
+            
+            <div class="flex flex-wrap gap-2 justify-center">
+              <span class="bg-blue-100 text-blue-800 text-xs px-2 py-1 rounded-full">Monitor</span>
+              <span class="bg-blue-100 text-blue-800 text-xs px-2 py-1 rounded-full">Real-time</span>
+              <span class="bg-blue-100 text-blue-800 text-xs px-2 py-1 rounded-full">Web</span>
+            </div>
+          </div>
+        </div>
+        
+        <div class="animate-fadeInUp">
+          <div class="bg-white rounded-2xl p-6 shadow-lg hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2">
+            <div class="w-16 h-16 bg-gradient-to-r from-blue-600 to-blue-700 rounded-full flex items-center justify-center mb-4 mx-auto">
+              <i class="fas fa-wrench text-white text-2xl"></i>
+            </div>
+            
+            <h3 class="text-xl font-bold text-blue-900 mb-3 text-center">
+              Manutenção Preventiva IoT
+            </h3>
+            
+            <p class="text-gray-600 text-center text-sm leading-relaxed mb-4">
+              Sistema IoT para manutenção preventiva com sensores e alertas automáticos para equipamentos.
+            </p>
+            
+            <div class="flex flex-wrap gap-2 justify-center">
+              <span class="bg-blue-100 text-blue-800 text-xs px-2 py-1 rounded-full">IoT</span>
+              <span class="bg-blue-100 text-blue-800 text-xs px-2 py-1 rounded-full">Sensores</span>
+              <span class="bg-blue-100 text-blue-800 text-xs px-2 py-1 rounded-full">Preventiva</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Diferenciais Section -->
+  <section id="diferenciais" class="py-16 bg-white">
+    <div class="container mx-auto px-6">
+      <div class="animate-fadeInUp">
+        <h2 class="text-4xl font-bold text-blue-900 mb-4 text-center">
+          Por que Escolher a MRJ?
+        </h2>
+        <p class="text-xl text-gray-600 text-center mb-12 max-w-3xl mx-auto">
+          Nossos diferenciais que fazem a diferença no seu projeto
+        </p>
+      </div>
+      
+      <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8 max-w-7xl mx-auto">
+        <div class="animate-fadeInLeft text-center">
+          <div class="bg-gradient-to-r from-blue-50 to-blue-100 rounded-2xl p-6 h-full">
+            <div class="w-20 h-20 bg-gradient-to-r from-blue-600 to-blue-700 rounded-full flex items-center justify-center mx-auto mb-4">
+              <i class="fas fa-rocket text-white text-3xl"></i>
+            </div>
+            
+            <h3 class="text-xl font-bold text-blue-900 mb-3">
+              Rapidez na Entrega
+            </h3>
+            
+            <p class="text-gray-600 text-sm leading-relaxed">
+              Projetos desenvolvidos com agilidade sem comprometer a qualidade técnica
+            </p>
+          </div>
+        </div>
+        
+        <div class="animate-fadeInUp text-center">
+          <div class="bg-gradient-to-r from-blue-50 to-blue-100 rounded-2xl p-6 h-full">
+            <div class="w-20 h-20 bg-gradient-to-r from-blue-600 to-blue-700 rounded-full flex items-center justify-center mx-auto mb-4">
+              <i class="fas fa-shield-alt text-white text-3xl"></i>
+            </div>
+            
+            <h3 class="text-xl font-bold text-blue-900 mb-3">
+              Garantia Estendida
+            </h3>
+            
+            <p class="text-gray-600 text-sm leading-relaxed">
+              Garantia de 2 anos em todos os projetos com suporte técnico incluso
+            </p>
+          </div>
+        </div>
+        
+        <div class="animate-fadeInUp text-center">
+          <div class="bg-gradient-to-r from-blue-50 to-blue-100 rounded-2xl p-6 h-full">
+            <div class="w-20 h-20 bg-gradient-to-r from-blue-600 to-blue-700 rounded-full flex items-center justify-center mx-auto mb-4">
+              <i class="fas fa-cog text-white text-3xl"></i>
+            </div>
+            
+            <h3 class="text-xl font-bold text-blue-900 mb-3">
+              Soluções Customizadas
+            </h3>
+            
+            <p class="text-gray-600 text-sm leading-relaxed">
+              Cada projeto é único e desenvolvido especificamente para sua aplicação
+            </p>
+          </div>
+        </div>
+        
+        <div class="animate-fadeInRight text-center">
+          <div class="bg-gradient-to-r from-blue-50 to-blue-100 rounded-2xl p-6 h-full">
+            <div class="w-20 h-20 bg-gradient-to-r from-blue-600 to-blue-700 rounded-full flex items-center justify-center mx-auto mb-4">
+              <i class="fas fa-headset text-white text-3xl"></i>
+            </div>
+            
+            <h3 class="text-xl font-bold text-blue-900 mb-3">
+              Suporte 24/7
+            </h3>
+            
+            <p class="text-gray-600 text-sm leading-relaxed">
+              Atendimento emergencial 24 horas para situações críticas via WhatsApp
+            </p>
+          </div>
+        </div>
+      </div>
+      
+      <div class="mt-16 max-w-4xl mx-auto">
+        <div class="bg-gradient-to-r from-blue-600 to-blue-700 rounded-2xl p-8 text-white text-center animate-fadeInUp">
+          <h3 class="text-2xl font-bold mb-4">
+            Mais de 50 projetos entregues com sucesso
+          </h3>
+          <p class="text-blue-100 mb-6 leading-relaxed">
+            Nossa experiência e dedicação resultam em soluções que realmente funcionam no ambiente industrial, com clientes satisfeitos em toda a região Sul do Brasil.
+          </p>
+          <div class="grid md:grid-cols-3 gap-6 text-center">
+            <div>
+              <div class="text-3xl font-bold mb-2">50+</div>
+              <div class="text-blue-200 text-sm">Projetos Concluídos</div>
+            </div>
+            <div>
+              <div class="text-3xl font-bold mb-2">2 Anos</div>
+              <div class="text-blue-200 text-sm">Garantia Estendida</div>
+            </div>
+            <div>
+              <div class="text-3xl font-bold mb-2">24/7</div>
+              <div class="text-blue-200 text-sm">Suporte Emergencial</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-blue-900 text-white py-12">
+    <div class="container mx-auto px-6">
+      <div class="grid md:grid-cols-3 gap-8 mb-8">
+        <!-- Company Info -->
+        <div class="text-center md:text-left">
+          <div class="flex items-center justify-center md:justify-start space-x-3 mb-4">
+            <img src="logo.png" alt="Logo MRJ Tecnologia" class="h-8 w-auto max-w-[80px] rounded-lg object-contain" />
+            <h3 class="text-xl font-bold">MRJ Tecnologia</h3>
+          </div>
+          <p class="text-blue-200 leading-relaxed">
+            Soluções tecnológicas especializadas em eletrônica industrial, automação e sistemas embarcados.
+          </p>
+        </div>
+        
+        <!-- Quick Links -->
+        <div class="text-center">
+          <h4 class="text-lg font-semibold mb-4">Links Rápidos</h4>
+          <ul class="space-y-2">
+            <li>
+              <a href="#sobre" class="text-blue-200 hover:text-white transition-colors duration-300">Sobre</a>
+            </li>
+            <li>
+              <a href="#servicos" class="text-blue-200 hover:text-white transition-colors duration-300">Serviços</a>
+            </li>
+            <li>
+              <a href="#portfolio" class="text-blue-200 hover:text-white transition-colors duration-300">Projetos</a>
+            </li>
+            <li>
+              <a href="#diferenciais" class="text-blue-200 hover:text-white transition-colors duration-300">Diferenciais</a>
+            </li>
+            <li>
+              <a href="#contato" class="text-blue-200 hover:text-white transition-colors duration-300">Contato</a>
+            </li>
+          </ul>
+        </div>
+        
+        <!-- Contact Info -->
+        <div class="text-center md:text-right">
+          <h4 class="text-lg font-semibold mb-4">Contato</h4>
+          <div class="space-y-2 text-blue-200">
+            <p class="flex items-center justify-center md:justify-end">
+              <i class="fas fa-envelope mr-2"></i>
+              contato.mrjtecnologia@gmail.com
+            </p>
+            <p class="flex items-center justify-center md:justify-end">
+              <i class="fas fa-map-marker-alt mr-2"></i>
+              Chapecó, SC
+            </p>
+            <p class="flex items-center justify-center md:justify-end">
+              <i class="fab fa-whatsapp mr-2"></i>
+              (49) 99905-2518
+            </p>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Separator -->
+      <div class="border-t border-blue-800 pt-8">
+        <div class="text-center">
+          <p class="text-blue-200">
+            &copy; 2025 MRJ Tecnologia. Todos os direitos reservados.
+          </p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- WhatsApp Float Button -->
+  <a href="https://wa.me/5549999052518" target="_blank" class="fixed bottom-6 right-6 bg-green-500 hover:bg-green-600 text-white p-4 rounded-full shadow-2xl transition-all duration-300 transform hover:scale-110 z-50 group" aria-label="Fale conosco no WhatsApp">
+    <div class="flex items-center space-x-2">
+      <i class="fab fa-whatsapp text-2xl"></i>
+      <span class="hidden group-hover:block bg-green-600 text-white px-3 py-1 rounded-lg text-sm absolute right-16 top-1/2 transform -translate-y-1/2 whitespace-nowrap shadow-lg">
+        Fale conosco
+      </span>
+    </div>
+    
+    <!-- Pulse Animation -->
+    <div class="absolute inset-0 rounded-full bg-green-500 animate-pulse opacity-75"></div>
+  </a>
+
+  <script>
+    // Mobile menu toggle
+    document.addEventListener('DOMContentLoaded', () => {
+      const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+      const mobileMenu = document.getElementById('mobile-menu');
+      
+      if (mobileMenuBtn && mobileMenu) {
+        mobileMenuBtn.addEventListener('click', () => {
+          mobileMenu.classList.toggle('hidden');
+        });
+      }
+
+      // Smooth scroll for navigation links
+      document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+        anchor.addEventListener('click', function (e) {
+          e.preventDefault();
+          const target = document.querySelector(this.getAttribute('href'));
+          if (target) {
+            target.scrollIntoView({
+              behavior: 'smooth',
+              block: 'start'
+            });
+          }
+        });
+      });
+
+      // Scroll animations
+      const observerOptions = {
+        threshold: 0.1,
+        rootMargin: '0px 0px -50px 0px'
+      };
+
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('revealed');
+          }
+        });
+      }, observerOptions);
+
+      // Observe all animated elements
+      document.querySelectorAll('.animate-fadeInUp, .animate-fadeInLeft, .animate-fadeInRight').forEach(el => {
+        observer.observe(el);
+      });
+
+      // Navbar scroll effect
+      const header = document.querySelector('header');
+      window.addEventListener('scroll', () => {
+        const currentScrollY = window.scrollY;
+        
+        if (currentScrollY > 100) {
+          header.classList.add('header-scrolled', 'shadow-2xl');
+        } else {
+          header.classList.remove('header-scrolled', 'shadow-2xl');
+        }
+      });
+    });
+  </script>
+
+</body>
+</html>
